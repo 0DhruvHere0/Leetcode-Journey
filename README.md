@@ -8,6 +8,7 @@
 | [0011-container-with-most-water](https://github.com/0DhruvHere0/Leetcode-Journey/tree/master/0011-container-with-most-water) |
 | [0048-rotate-image](https://github.com/0DhruvHere0/Leetcode-Journey/tree/master/0048-rotate-image) |
 | [0162-find-peak-element](https://github.com/0DhruvHere0/Leetcode-Journey/tree/master/0162-find-peak-element) |
+| [0169-majority-element](https://github.com/0DhruvHere0/Leetcode-Journey/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/0DhruvHere0/Leetcode-Journey/tree/master/0229-majority-element-ii) |
 | [0540-single-element-in-a-sorted-array](https://github.com/0DhruvHere0/Leetcode-Journey/tree/master/0540-single-element-in-a-sorted-array) |
 | [0875-koko-eating-bananas](https://github.com/0DhruvHere0/Leetcode-Journey/tree/master/0875-koko-eating-bananas) |
@@ -33,21 +34,25 @@
 ## Hash Table
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/0DhruvHere0/Leetcode-Journey/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/0DhruvHere0/Leetcode-Journey/tree/master/0229-majority-element-ii) |
 | [1512-number-of-good-pairs](https://github.com/0DhruvHere0/Leetcode-Journey/tree/master/1512-number-of-good-pairs) |
 ## Sorting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/0DhruvHere0/Leetcode-Journey/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/0DhruvHere0/Leetcode-Journey/tree/master/0229-majority-element-ii) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/0DhruvHere0/Leetcode-Journey/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/0DhruvHere0/Leetcode-Journey/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/0DhruvHere0/Leetcode-Journey/tree/master/0229-majority-element-ii) |
 | [1512-number-of-good-pairs](https://github.com/0DhruvHere0/Leetcode-Journey/tree/master/1512-number-of-good-pairs) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/0DhruvHere0/Leetcode-Journey/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/0DhruvHere0/Leetcode-Journey/tree/master/0229-majority-element-ii) |
 ## Math
 |  |
@@ -139,4 +144,8 @@
 |  |
 | ------- |
 | [2574-left-and-right-sum-differences](https://github.com/0DhruvHere0/Leetcode-Journey/tree/master/2574-left-and-right-sum-differences) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/0DhruvHere0/Leetcode-Journey/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
